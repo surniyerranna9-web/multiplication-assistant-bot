@@ -24,15 +24,15 @@ if "score" not in st.session_state:
 if "total" not in st.session_state:
     st.session_state.total = 0
 if "num1" not in st.session_state:
-    st.session_state.num1 = random.randint(2, 20)
-    st.session_state.num2 = random.randint(1, 10)
+    st.session_state.num1 = random.randint(12, 19)
+    st.session_state.num2 = random.randint(12, 19)
 if "feedback" not in st.session_state:
     st.session_state.feedback = None
 
 # --- Generate Next Question ---
 def next_question():
-    st.session_state.num1 = random.randint(2, 20)
-    st.session_state.num2 = random.randint(1, 10)
+    st.session_state.num1 = random.randint(12, 19)
+    st.session_state.num2 = random.randint(12, 19)
 
 # --- Process User Answer ---
 def evaluate_answer(user_val):
